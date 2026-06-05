@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c6h8dpqre66mp"]
+
+[ext_resource type="PackedScene" uid="uid://lw3o01cod1rr" path="res://assets/sconce.glb" id="1_ftxov"]
+[ext_resource type="PackedScene" uid="uid://b1eh4pfcysvlh" path="res://scenes/candle.tscn" id="2_mlyc2"]
+
+[node name="Node3D" type="Node3D" unique_id=1939361813]
+
+[node name="sconce" parent="." unique_id=303276689 instance=ExtResource("1_ftxov")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 5, -1)
+
+[node name="Node3D" parent="." unique_id=392754712 instance=ExtResource("2_mlyc2")]

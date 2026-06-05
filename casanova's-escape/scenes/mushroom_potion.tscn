@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bu00bcagkdg6p"]
+
+[ext_resource type="PackedScene" uid="uid://cf56lwvn1u0ba" path="res://assets/mushroom_potion.glb" id="1_cuwnr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_snqpo"]
+
+[node name="Node3D" type="Node3D" unique_id=1310608195]
+
+[node name="mushroom_potion" parent="." unique_id=1654396405 instance=ExtResource("1_cuwnr")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="mushroom_potion" unique_id=132640496]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="mushroom_potion/StaticBody3D" unique_id=1188739454]
+shape = SubResource("BoxShape3D_snqpo")
