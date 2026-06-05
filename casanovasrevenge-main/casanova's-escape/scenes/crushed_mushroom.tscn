@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dd1o58ekyt75y"]
+
+[ext_resource type="PackedScene" uid="uid://c7r8c36famq1v" path="res://assets/mushroom_in_bowl.glb" id="1_36hha"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_617xq"]
+
+[node name="Node3D" type="Node3D" unique_id=1934952807]
+
+[node name="mushroom_in_bowl" parent="." unique_id=966300063 instance=ExtResource("1_36hha")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="mushroom_in_bowl" unique_id=989152985]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="mushroom_in_bowl/StaticBody3D" unique_id=407030423]
+shape = SubResource("BoxShape3D_617xq")

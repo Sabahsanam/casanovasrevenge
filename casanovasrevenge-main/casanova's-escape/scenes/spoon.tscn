@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://clqsriwxj21v5"]
+
+[ext_resource type="PackedScene" uid="uid://dtfkehsayakel" path="res://assets/spoon.glb" id="1_l12hh"]
+[ext_resource type="Script" path="res://scripts/item.gd" id="2_item"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cax38"]
+size = Vector3(1.2786865, 0.106552124, 0.30297852)
+
+[node name="Node3D" type="Node3D" unique_id=1209355212]
+
+[node name="spoon" parent="." unique_id=229641838 instance=ExtResource("1_l12hh")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="spoon" unique_id=428135117]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="spoon/StaticBody3D" unique_id=1950587853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.30633545, 0.00011444092, 0)
+shape = SubResource("BoxShape3D_cax38")
+
+[node name="Item" type="Node" parent="." unique_id=2002000001]
+script = ExtResource("2_item")
+item_id = "spoon"
+item_name = "Spoon"
+max_stack = 1
