@@ -1,0 +1,3 @@
+[submodule "casanova's-escape/addons/inventory-system"]
+	path = casanova's-escape/addons/inventory-system
+	url = https://github.com/expressobits/inventory-system.git
