@@ -1,7 +1,0 @@
-[gd_scene format=3]
-
-[ext_resource type="Script" path="res://ui/crafting_screen.gd" id="1_cs"]
-
-[node name="CraftingScreen" type="CanvasLayer"]
-layer = 15
-script = ExtResource("1_cs")
